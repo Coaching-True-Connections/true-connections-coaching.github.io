@@ -1,0 +1,58 @@
+/* Shared announcement: Option B, isolated to this review artifact. */
+.tc-site-rollout .announce {
+  font-family:'Source Sans 3',sans-serif;
+  font-size:15px;
+  font-weight:500;
+  letter-spacing:0;
+  padding-block:8px;
+}
+.tc-site-rollout .announce-copy {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+}
+.tc-site-rollout .announce a,
+.tc-site-rollout .announce a:hover,
+.tc-site-rollout .announce a:focus-visible {
+  color:#88442D;
+  font-weight:600;
+  background:transparent;
+}
+.page-about.tc-nov18 main .who-grid .who-card p {
+  font-family:'Source Sans 3',sans-serif;
+  font-size:16px;
+  font-weight:400;
+  font-style:normal;
+  line-height:1.6;
+  color:var(--ink-2);
+  margin:0;
+}
+.page-home .refinement-link {
+  color:var(--ink);
+  font-weight:600;
+  font-size:13px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border-bottom:1px solid currentColor;
+  padding-bottom:2px;
+}
+.page-home .refinement-link:focus-visible {outline:3px solid var(--forest);outline-offset:5px}
+.page-home .refinement-rates {text-align:center;margin:28px auto 0}
+@media(max-width:880px) {
+  .tc-site-rollout .announce {font-size:14px;padding-block:9px}
+  .tc-site-rollout .announce-copy {flex-direction:column;gap:2px}
+  .tc-site-rollout .announce a {margin:0}
+}
+/* Heading opt-ins are added only after checking the final copy in-browser. */
+
+@media(max-width:1079px) {
+  :is(.page-home,.page-about,.page-coaching,.page-consulting,.page-how-it-works,.page-faq,.page-contact) [data-tc-balance="mobile"] {text-wrap:balance}
+}
+@media(min-width:600px) and (max-width:1079px) {
+  .page-home [data-tc-balance="tablet"] {text-wrap:balance}
+}
+@media(min-width:360px) and (max-width:1079px) {
+  .page-about [data-tc-balance="phone-wide"] {text-wrap:balance}
+}
