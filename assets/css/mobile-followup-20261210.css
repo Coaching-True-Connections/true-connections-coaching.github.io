@@ -1,0 +1,18 @@
+/* Match the existing Coaching four-step phone breakpoint exactly. */
+@media(max-width:600px) {
+  .tc-site-rollout.page-consulting .process-wrap.four {grid-template-columns:minmax(0,1fr)}
+}
+/* Preserve independent multicolumn paragraph spacing and the existing 56px gap. */
+@media(min-width:881px) {
+  .page-home .editorial .body [data-note-part="biography"] {
+    break-before:column;
+    -webkit-column-break-before:always;
+  }
+}
+@media(max-width:1079px) {
+  [data-tc-balance="followup"] {text-wrap:balance}
+}
+@media(max-width:880px) {
+  .page-about #meet-brom-biography {scroll-margin-top:calc(var(--tc-site-nav-height,72px) + 16px)}
+  .page-about #meet-brom-biography[tabindex="-1"]:focus {outline:none}
+}
