@@ -424,7 +424,34 @@
 <link rel="stylesheet" href="/assets/css/brom-updates-20261123.css">
 <link rel="stylesheet" href="/assets/css/launch-20261124.css">
 <link rel="stylesheet" href="/assets/css/brom-updates-20261126.css">
-<link rel="stylesheet" href="/assets/css/approved-layout-20261210.css"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="stylesheet" href="/assets/css/refinements-20261210.css"><link rel="stylesheet" href="/assets/css/mobile-followup-20261210.css"></head>
+<link rel="stylesheet" href="/assets/css/approved-layout-20261210.css"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="stylesheet" href="/assets/css/refinements-20261210.css"><link rel="stylesheet" href="/assets/css/mobile-followup-20261210.css"><style id="testimonials-stacked-columns">
+/* Testimonials: natural-height desktop columns, with source-order fallback. */
+.testimonial-group .testimonial-attribution {
+  flex-direction: row;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+@media (min-width: 881px) {
+  .testimonial-group .testimonial-grid { grid-template-columns: minmax(0, 1fr); }
+  .testimonial-group .testimonial-grid[data-stacked-columns] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .testimonial-grid[data-stacked-columns] > :nth-child(1) { grid-column: 1; grid-row: 1; }
+  .testimonial-grid[data-stacked-columns] > :nth-child(2) { grid-column: 2; grid-row: 1; }
+  .testimonial-grid[data-stacked-columns] > :nth-child(3) {
+    grid-column: 2;
+    grid-row: 2;
+    margin-block-start: calc(-1 * var(--testimonial-right-rise, 0px));
+  }
+  .testimonial-grid[data-stacked-columns] > :nth-child(4) {
+    grid-column: 1;
+    grid-row: 2;
+    margin-block-start: calc(-1 * var(--testimonial-left-rise, 0px));
+  }
+}
+</style>
+</head>
 <body class="tc-direct-port tc-site-rollout tc-nov11 tc-nov13 tc-nov16 tc-nov18 page-testimonials" data-brom-wide-review="">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Announce bar (Direction 04 signature) -->
@@ -465,7 +492,7 @@
         <h1>Client <em>experiences</em>.</h1>
       </div>
       <div class="hero-summary">
-        <p class="lede">Read what clients have shared about working with Brom on personal goals, relationships, careers, and business challenges.</p>
+        <p class="lede">There’s only so much I can tell you about what it’s like to work with me. I figured you might appreciate hearing from a few people who have.</p>
         
         <div class="actions"><a href="/contact-us/#best-ways-to-reach-out" class="btn primary">Start the Conversation</a></div>
       </div>
@@ -491,14 +518,23 @@
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>I used to get secretly excited when people canceled plans with me. Even people I really liked and wanted to see! I mentioned this to Brom one day and we got to talking about how much of my free time I had already committed to other people. I honestly hadn’t realized how often I was saying yes to things out of guilt. I’m getting better about that and have even started hiking again, which I’ve missed so much.</p>
-      <p>Also, if you’re putting off calling him because you have no idea what you’d even say, that was me. He’s incredibly easy to talk to.</p>
-      <footer class="testimonial-attribution"><span>— Laura M.</span><span>Life coaching client</span></footer>
+      <p>In case anyone else thinks you need some big life goal to call a coach, mine was a Saturday to myself. I say “let me check” now when somebody asks for a favor. Even when I know perfectly well I’m free and just want to go hiking.</p>
+      <footer class="testimonial-attribution"><span>— Laura M.</span> <span>· Life coaching</span></footer>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <span class="testimonial-mark" aria-hidden="true">“</span>
+      <p>Making friends after I moved here was harder than I expected. I found a book club, read the whole book, drove there … and then sat in the parking lot and went home. I was a little embarrassed telling Brom that part. He took it seriously, and we talked about what would make it easier to walk in next time. I ended up emailing the woman who runs it. She wrote back, “Come sit by me!” I’ve been twice now.</p>
+      <footer class="testimonial-attribution"><span>— Sarah C.</span> <span>· Life coaching</span></footer>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <span class="testimonial-mark" aria-hidden="true">“</span>
+      <p>Very easy to talk to. For somebody as private as I am, that counts for a lot.</p>
+      <footer class="testimonial-attribution"><span>— Amy P.</span> <span>· Life coaching</span></footer>
     </blockquote>
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
       <p>Some of the best conversations I had with Brom were on days when I almost canceled my appointment because I hadn’t done any of the things we’d talked about. I figured he’d be disappointed in me. Instead we ended up figuring out why I kept setting myself up to fail. Turns out I’m pretty ambitious when it comes to planning what I’ll get done after work and considerably less ambitious when I actually get home. We’ve made some adjustments and I’m doing a lot better. Really appreciate his patience with me.</p>
-      <footer class="testimonial-attribution"><span>— Daniel R.</span><span>Life coaching client</span></footer>
+      <footer class="testimonial-attribution"><span>— Daniel R.</span> <span>· Life coaching</span></footer>
     </blockquote>
   </div>
 </section>
@@ -507,14 +543,19 @@
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>Brom, you would have been so proud of me today!! Remember how we talked about me giving my team a deadline and then immediately talking them out of it? I asked for the revised draft by Thursday and then I stopped talking. Didn’t apologize or offer them Friday or tell them whenever they got around to it would be fine. And you know what they said? Okay 😂</p>
-      <footer class="testimonial-attribution"><span>— Megan T.</span><span>Leadership coaching client</span></footer>
+      <p>My email to the team said “I need the draft by Thursday” and then “no rush” two lines later 😂</p>
+      <p>Glad I showed Brom before I hit send. He asked why Thursday mattered, and what I ended up sending was, “Could you get me the draft by Thursday afternoon? I’ve set aside Friday morning to read it.”</p>
+      <footer class="testimonial-attribution"><span>— Megan T.</span> <span>· Leadership coaching</span></footer>
     </blockquote>
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>I consulted with Brom when I was considering a job offer that would have meant a substantial increase in pay and a considerably longer commute. Friends and family had been generous with their opinions and I was probably more conflicted than when I started. One thing Brom had me do was walk him through what a typical workday would look like if I accepted the position. I hadn't given nearly enough thought to how little time I would have with my kids during the week.</p>
-      <p>I ultimately declined the offer. I appreciated being able to work through that decision with someone who had no personal investment in the outcome. I would gladly work with him again.</p>
-      <footer class="testimonial-attribution"><span>— Brian K.</span><span>Career coaching client</span></footer>
+      <p>The most useful feedback I got from Brom was about how I came across when I disagreed with someone. I’d been in a supervisory role for years and nobody had ever been that candid with me.</p>
+      <footer class="testimonial-attribution"><span>— Scott J.</span> <span>· Leadership coaching</span></footer>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <span class="testimonial-mark" aria-hidden="true">“</span>
+      <p>I ended up turning down a job that paid quite a bit more. I went back and forth on it for weeks. One thing I appreciated about Brom was that I could tell him I’d changed my mind again and he’d hear me out. In the end, once I figured out how late I’d get home with the longer commute, I knew I wanted those evenings with my kids.</p>
+      <footer class="testimonial-attribution"><span>— Brian K.</span> <span>· Career coaching</span></footer>
     </blockquote>
   </div>
 </section>
@@ -523,13 +564,13 @@
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>Oh goodness, I had plenty to say to Brom about my sister. What I needed help with was figuring out how much of it I ought to say to her! I’d been frustrated for years with being the one who organized all of our family get-togethers. Brom and I practiced how I might go about asking her for some help and when I finally worked up the nerve to ask her, she said sure! Just like that. She took care of all the food at our last one and I actually got to sit down and visit with everybody for a change. I wish I’d done this years ago!</p>
-      <footer class="testimonial-attribution"><span>— Julie H.</span><span>Relationship coaching client</span></footer>
+      <p>I was worried he’d take sides. He let us both finish a sentence, which is more than we’d been doing at home.</p>
+      <footer class="testimonial-attribution"><span>— Matt S.</span> <span>· Relationship coaching</span></footer>
     </blockquote>
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>Wasn’t real excited about the idea of paying somebody to watch us argue. Glad we went though. Brom was easy to talk to and I thought he was fair to both of us. We still disagree about money but we can sit down and go over the bills now without it ruining the rest of the evening.</p>
-      <footer class="testimonial-attribution"><span>— Matt S.</span><span>Relationship coaching client</span></footer>
+      <p>To be fair to my sister, she asked every week what she could bring for Sunday dinner. I always told her, “Oh, just yourself!” Then there I’d be in the kitchen peeling potatoes, annoyed that everybody else got to sit and visit. It sounded a little different once I told Brom the whole story. We practiced what I could say the next time she offered, because even asking my own sister to bring the main dish felt funny to me. She brought lasagna last Sunday and I got to sit down and eat it with her.</p>
+      <footer class="testimonial-attribution"><span>— Julie H.</span> <span>· Relationship coaching</span></footer>
     </blockquote>
   </div>
 </section>
@@ -549,14 +590,21 @@
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>Well worth the money. I had new customers calling and half the time I couldn't tell you if anybody had called them back. Had a whole list of other things I wanted to go over with Brom but he helped me see how much business I was potentially losing right there. We had a system in place by the following Monday. I'll be using him again.</p>
-      <footer class="testimonial-attribution"><span>— Ryan W.</span><span>Business consulting client</span></footer>
+      <p>We were falling behind on jobs and I figured I needed another installer. Had the ad half written when I called Brom.</p>
+      <p>We went back through a couple weeks’ worth of jobs to see where we were losing time. One morning I had three guys standing around waiting on materials I hadn’t gotten around to ordering. A fourth guy would’ve been standing there too.</p>
+      <p>I was trying to handle all the ordering and scheduling myself between jobs. Brom helped me work out how much of that I could hand off and how many hours a week it would take. Ended up running an ad for part-time office help.</p>
+      <footer class="testimonial-attribution"><span>— Ryan W.</span> <span>· Business consulting</span></footer>
     </blockquote>
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
-      <p>One of the things that impressed me most about Brom was his ability to facilitate what could have been a rather uncomfortable discussion among our staff. There was a fair amount of frustration over things that weren’t getting done, and I had some concerns about how the conversation might go. As it turned out, several of us had attended the very same meetings and come away with entirely different understandings of who had agreed to do what. Brom handled that discussion beautifully.</p>
-      <p>Several months later, we are still using the process he helped us develop. I can't remember the last time we spent half a meeting revisiting something we thought we'd already settled. I would highly recommend him.</p>
-      <footer class="testimonial-attribution"><span>— Susan B.</span><span>Team consulting client</span></footer>
+      <p>Worth the money. He came prepared and we got right to work.</p>
+      <footer class="testimonial-attribution"><span>— Jason L.</span> <span>· Business consulting</span></footer>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <span class="testimonial-mark" aria-hidden="true">“</span>
+      <p>Usually I’m the one running our staff meetings, and half my attention is on the clock. It was a relief to have Brom run one so I could sit with my team and listen. We were considering evening appointments. Our front desk staff kept hearing from people who couldn’t get there by five, and the people who’d be staying late had some fair questions about coverage.</p>
+      <p>One thing I liked was that Brom asked what we’d need to know before we could make a decision. That got us talking. By the end, we’d picked one evening to try for a month and a date to hear how it went for the people who worked it. I’d happily have him back.</p>
+      <footer class="testimonial-attribution"><span>— Susan B.</span> <span>· Team consulting</span></footer>
     </blockquote>
   </div>
 </section>
@@ -567,10 +615,10 @@
     <div class="copy">
       <div class="kicker">Ready to begin?</div>
       <h2 id="testimonials-cta-heading">Start the conversation.</h2>
-      <p>Maybe you see a little of yourself in one of these stories. Or perhaps what you're facing is entirely different.</p>
-      <p>You don't need to have everything figured out before reaching out. Let's start with a conversation about what's going on in your life, what you'd like to see change, and whether working together feels like a good fit.</p>
-      <p>I offer a free 15–20-minute discovery call so you can get to know me, ask questions, and decide how you'd like to move forward.</p>
-      <div class="actions"><a href="/contact-us/#best-ways-to-reach-out" class="btn primary">Start the Conversation</a></div>
+      <p>Maybe you see a little of yourself in one of these stories. Or perhaps what you’re facing is entirely different.</p>
+      <p>If you’ve been trying to figure out what to say when you reach out, “I’m not quite sure where to start, but I’d like to talk” is plenty.</p>
+      <p>I offer a free 15–20-minute discovery call so you can ask questions, tell me a little about what’s going on, and get a feel for whether you’d like to work with me.</p>
+      <div class="actions"><a href="/contact-us/#best-ways-to-reach-out" class="btn primary">Email or Call Brom</a></div>
     </div>
     <div class="panel"><div class="ribbon">Scope note</div><h3>Coaching &amp; consulting only</h3><p class="scope" style="font-size:15px;color:#d9d2c2;line-height:1.6;margin-top:4px;">True Connections provides coaching and consulting services only. Services are not therapy, diagnosis, or clinical mental health treatment.</p></div>
   </div>
@@ -656,5 +704,43 @@
 <script src="/assets/js/true-connections-redesign.js"></script>
 <script src="/assets/js/brom-updates-20261113.js"></script>
 
+<script>
+/* Preserve document order while stacking each desktop column independently. */
+(() => {
+  const grids = [...document.querySelectorAll('.testimonial-group .testimonial-grid')];
+  if (!('ResizeObserver' in window)) return;
+  const desktop = matchMedia('(min-width: 881px)');
+  let pending = false;
+  function update() {
+    pending = false;
+    for (const grid of grids) {
+      if (!desktop.matches) { grid.removeAttribute('data-stacked-columns'); continue; }
+      try {
+        grid.setAttribute('data-stacked-columns', '');
+        const cards = grid.children;
+        const left = cards[0].getBoundingClientRect().height;
+        const right = cards[1].getBoundingClientRect().height;
+        const tallest = Math.max(left, right);
+        for (const [side, value] of [['left', tallest - left], ['right', tallest - right]]) {
+          const key = `--testimonial-${side}-rise`;
+          const next = `${value}px`;
+          if (grid.style.getPropertyValue(key) !== next) grid.style.setProperty(key, next);
+        }
+      } catch (_) { grid.removeAttribute('data-stacked-columns'); }
+    }
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(update); }
+  }
+  const observer = new ResizeObserver(schedule);
+  for (const grid of grids) {
+    observer.observe(grid);
+    for (const card of [...grid.children].slice(0, 2)) observer.observe(card);
+  }
+  desktop.addEventListener('change', schedule);
+  if (document.fonts) document.fonts.ready.then(schedule);
+  schedule();
+})();
+</script>
 </body>
 </html>
