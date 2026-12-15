@@ -1,0 +1,33 @@
+/* Scoped December 14 copy and pricing refinements. */
+[data-tc-dec14] .tc-dec14-location {font:400 16px/1.4 'Source Sans 3',sans-serif!important;color:#285C3B!important;text-align:center!important;margin:14px 0 0!important;text-shadow:none!important}
+[data-tc-dec14] .tc-dec14-prose {max-width:740px;margin:0 auto;text-align:left}
+[data-tc-dec14] .tc-dec14-prose p {font-size:18px;line-height:1.65;margin:0 0 22px}
+[data-tc-dec14] .tc-dec14-prose p:last-child {margin-bottom:0}
+[data-tc-dec14] .tc-dec14-approach-lead {max-width:740px;margin:28px auto 20px;font-size:18px}
+[data-tc-dec14] .tc-dec14-about-how {position:relative;padding-bottom:160px}
+[data-tc-dec14] .tc-dec14-about-wave {position:absolute;bottom:0;left:0;width:100%;margin:0;pointer-events:none}
+[data-tc-dec14] .tc-dec14-consulting-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1060px;margin-inline:auto}
+[data-tc-dec14] .tc-dec14-consulting-grid .who-card h3 {font:500 27px/1.2 'Lora',serif;color:var(--ink);margin:0 0 14px}
+[data-tc-dec14] .tc-dec14-consulting-grid .who-card p {font-size:18px;line-height:1.65;color:var(--ink-2)}
+[data-tc-dec14] .tc-dec14-support-intro {max-width:740px;margin:24px auto 0;font-size:18px;line-height:1.65;color:inherit;text-align:center}
+[data-tc-dec14] .tc-dec14-process-intro {max-width:740px;margin:24px auto 0;font-size:18px;line-height:1.65;text-align:center}
+[data-tc-dec14] .tc-dec14-pricing-preface {max-width:1060px;margin:0 auto 24px;font-size:18px;line-height:1.65}
+[data-tc-dec14] .tc-savings {display:block;margin-top:5px;font:600 16px/1.4 'Source Sans 3',sans-serif;color:#285C3B;white-space:normal}
+@media(max-width:880px) {
+ [data-tc-dec14] .tc-dec14-prose p,[data-tc-dec14] .tc-dec14-approach-lead,[data-tc-dec14] .tc-dec14-consulting-grid .who-card p,[data-tc-dec14] .tc-dec14-support-intro,[data-tc-dec14] .tc-dec14-process-intro,[data-tc-dec14] .tc-dec14-pricing-preface {font-size:17px}
+}
+@media(max-width:600px) {
+ [data-tc-dec14] .tc-dec14-consulting-grid {grid-template-columns:minmax(0,1fr)}
+ [data-tc-dec14] .tc-dec14-consulting-grid .who-card h3 {font-size:25px}
+}
+
+[data-tc-dec14] #my-approach h2,[data-tc-dec14] #how-i-work h2 {text-wrap:balance}
+
+/* Existing pale sage provides readable italic emphasis on the new teal section. */
+[data-tc-dec14] #how-i-work h2 em {color:#D4ECCD}
+
+/* Cover only the fractional SVG bottom edge with the incoming paper surface. */
+[data-tc-dec14] .tc-dec14-about-how::after {content:"";position:absolute;inset:auto 0 -0.5px;height:2px;background:var(--warm-cream);z-index:4;pointer-events:none}
+
+/* Incoming paper covers the fractional clipped SVG edge, not a new divider. */
+[data-tc-dec14] .tc-dec14-about-how + section[data-screen-label="About · Works with"] {margin-top:-1px;position:relative;z-index:3}
