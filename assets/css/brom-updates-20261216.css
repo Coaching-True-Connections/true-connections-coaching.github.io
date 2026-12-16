@@ -1,0 +1,30 @@
+/* Home wording and independent columns retain the established type and measures. */
+.page-home .tc-keep-phrase {white-space:nowrap}
+.page-home .tc-location-place,.page-home .tc-location-services {display:inline}
+.page-home .tc-dec14-location[data-tc-location-lines="stacked"] :is(.tc-location-place,.tc-location-services) {display:block}
+.page-home .tc-dec14-location[data-tc-location-lines="stacked"] .tc-location-separator {display:none}
+.page-home .editorial .body.tc-note-columns {columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;align-items:start}
+.page-home .tc-note-column {min-width:0}
+.page-home .tc-note-opening {display:flow-root}
+.page-home .editorial .tc-note-column > p {margin:0 0 18px}
+@media(max-width:880px) {
+ .page-home .editorial .body.tc-note-columns {grid-template-columns:minmax(0,1fr)}
+}
+/* Readable fallback before scripting or when scripting is unavailable. */
+@media(max-width:480px) {
+ .page-home .tc-dec14-location:not([data-tc-location-lines]) :is(.tc-location-place,.tc-location-services) {display:block}
+ .page-home .tc-dec14-location:not([data-tc-location-lines]) .tc-location-separator {display:none}
+}
+.page-how-it-works .tc-consulting-term h3 {font:500 26px/1.25 'Lora',serif;color:#1A3320;margin:0 0 12px}
+.page-how-it-works .tc-consulting-term p {font-size:18px;line-height:1.65;margin:0}
+.page-how-it-works .tc-consulting-term {padding:24px 0}
+.page-how-it-works .tc-consulting-term:first-child {padding-top:0}
+.page-how-it-works .tc-consulting-term + .tc-consulting-term {border-top:1px solid rgba(26,51,32,.18)}
+@media(min-width:601px) {
+ .page-how-it-works [data-tc-pricing-aligned] .tc-consulting-term {display:grid;grid-template-columns:var(--tc-pricing-first-column) minmax(0,1fr);column-gap:0;align-items:start}
+ .page-how-it-works [data-tc-pricing-aligned] .tc-consulting-term h3 {padding-right:24px;margin-bottom:0}
+}
+@media(max-width:880px) {
+ .page-how-it-works .tc-consulting-term p {font-size:17px}
+ .page-how-it-works .tc-consulting-term h3 {font-size:24px}
+}
