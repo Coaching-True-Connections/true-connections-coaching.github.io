@@ -1,0 +1,22 @@
+/* Italic heading emphasis only on the existing dark-teal surfaces. */
+.tc-nov18.page-home .expect h2 em,
+.tc-nov18 .feature.teal .head h2 em,
+.tc-nov18[data-tc-dec14] #how-i-work h2 em { color:#8BCF7D; }
+
+/* New audience headings reuse the existing card-title typography. */
+.page-home #supported .aud-card h3 {
+  font:500 26px/1.2 'Lora',serif;
+  color:var(--ink);
+  margin:0 0 14px;
+}
+.page-home .tc-note-columns p,
+.page-home #supported .aud-card p,
+.page-home #supported .path-card p,
+.page-home #begin .copy p,
+.page-coaching [data-screen-label="Coaching · Focus areas"] .who-card p,
+.page-about .hero-summary .lede,
+.page-how-it-works .hero-summary .lede,
+.page-how-it-works .vstep:nth-child(2) :is(p,li) { text-wrap:pretty; }
+@media(max-width:880px) {
+  .page-home #supported .aud-card h3 {font-size:24px;}
+}
