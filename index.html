@@ -203,7 +203,7 @@
   .editorial .standfirst { font-family: 'Lora', serif; font-size: 23px; line-height: 1.5; color: var(--ink-2); text-align: center; max-width: 800px; margin: 22px auto 0; }
   .editorial .body { columns: 2; column-gap: 56px; margin-top: 40px; font-size: 17px; line-height: 1.78; color: var(--ink-2); }
   .editorial .body p { margin-bottom: 18px; break-inside: avoid; }
-  .editorial .body p:first-child::first-letter { font-family: 'Lora', serif; font-size: 86px; float: left; line-height: .82; padding-right: 14px; padding-top: 8px; color: var(--green-deep); font-weight: 500; }
+  .editorial .body .tc-note-opening::first-letter { font-family: 'Lora', serif; font-size: 86px; float: left; line-height: .82; padding-right: 14px; padding-top: 8px; color: var(--green-deep); font-weight: 500; }
   .pullquote { margin: 40px auto 0; max-width: 780px; padding: 32px 44px; border-radius: 4px; text-align: center; background: var(--cream-2); position: relative; box-shadow: inset 0 0 0 1px rgba(184,91,58,.18); }
   .pullquote::before { content: "\201C"; position: absolute; left: 16px; top: -8px; font-family: 'Lora', serif; font-size: 80px; line-height: 1; color: var(--terracotta); }
   .pullquote q { font-family: 'Lora', serif; font-style: italic; font-size: 25px; line-height: 1.42; color: var(--ink); quotes: none; }
@@ -354,7 +354,7 @@
 <link rel="stylesheet" href="/assets/css/launch-20261124.css">
 <link rel="stylesheet" href="/assets/css/brom-updates-20261126.css">
 <link rel="stylesheet" href="/assets/css/approved-layout-20261210.css"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="stylesheet" href="/assets/css/refinements-20261210.css"><link rel="stylesheet" href="/assets/css/mobile-followup-20261210.css"><link rel="stylesheet" href="/assets/css/brom-updates-20261214.css">
-</head>
+<link rel="stylesheet" href="/assets/css/brom-updates-20261216.css"></head>
 <body class="tc-direct-port tc-site-rollout tc-nov11 tc-nov13 tc-nov16 tc-nov18 page-home" data-brom-wide-review="" data-tc-dec14="">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Announce bar (Direction 04 signature) -->
@@ -397,13 +397,13 @@
         <h1 data-tc-balance="tablet">Move from stuck to <em>clear, confident</em> action.</h1>
       </div>
       <div class="hero-summary">
-        <p class="lede">Hi, I’m Brom Glidden. Together, we can work through a difficult decision, figure out what comes next, or find the words for a conversation you’ve been putting off.</p>
+        <p class="lede">Hi, I’m Brom Glidden. Together, we can work through a difficult decision, figure out what comes next, or find the words for a conversation you’ve been <span class="tc-keep-phrase">putting off.</span></p>
         
         <div class="actions">
           <a href="/contact-us/#best-ways-to-reach-out" class="btn primary">Start the Conversation</a>
           <a href="/coaching-services/" class="btn cream">Explore Coaching</a>
         </div>
-      <p class="tc-dec14-location">Sandpoint, Idaho · In-person and online sessions</p></div>
+      <p class="tc-dec14-location"><span class="tc-location-place">Sandpoint, Idaho</span> <span class="tc-location-separator" aria-hidden="true">·</span> <span class="tc-location-services">In-person and online sessions</span></p></div>
     </div>
   </div>
 </section>
@@ -421,13 +421,10 @@
       <div class="kicker tc-nov20-lined-label">A note from Brom</div>
       <h2>A practical, personal approach to change.</h2>
     </div>
-    <div class="body">
-      <p>You may already know something needs to change without knowing where to start. Maybe you are facing a difficult decision, having the same frustrating conversation, or struggling to follow through on something that matters to you. You do not need to have it all figured out before we talk.</p>
-      <p data-note-part="role">My role is to help you sort through what is happening, understand your options, and decide what comes next.</p>
-<p data-note-part="biography">I bring a master’s degree in counseling and more than 15 years of experience supporting people through personal, relationship, and professional challenges. At True Connections, I use that background in my work as a life coach and consultant.</p>
+    <div class="body tc-note-columns"><div class="tc-note-column tc-note-left"><p class="tc-note-opening">You’ve probably given some thought to what you’d like to change. I’m also interested in what you’d like to keep.</p><p>Maybe you really enjoy being the person your family, friends, or coworkers can count on. You’d just like to be able to turn your phone off for an evening without feeling like you’ve let somebody down.</p><p>I think it’s important that we take both of those things into consideration.</p></div><div class="tc-note-column tc-note-right"><p data-note-part="biography">I bring a master’s degree in counseling and more than 15 years of experience supporting people through personal, relationship, and professional challenges. At True Connections, I use that background in my work as a life coach and consultant.</p>
 <p data-tc-copy="home.note">I’ll listen closely, ask questions, and tell you what I’m noticing. If something we’ve talked about makes sense while we’re meeting but doesn’t work out during the week, I want to hear about that, too. That helps us figure out what might work better for you.</p>
 
-    <p><a href="/about-us/#meet-brom-glidden" class="refinement-link">Meet Brom Glidden →</a></p></div>
+    <p><a href="/about-us/#meet-brom-glidden" class="refinement-link">Meet Brom Glidden →</a></p></div></div>
     </div>
 </section>
 
@@ -630,5 +627,5 @@
 <script src="/assets/js/true-connections-redesign.js"></script>
 <script src="/assets/js/brom-updates-20261113.js"></script>
 
-</body>
+<script src="/assets/js/brom-updates-20261216.js" defer></script></body>
 </html>
