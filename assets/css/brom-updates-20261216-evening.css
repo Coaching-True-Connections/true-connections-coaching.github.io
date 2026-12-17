@@ -1,0 +1,116 @@
+/* Semantic readability roles; preserve the established responsive headings. */
+.tc-direct-port.tc-site-rollout .btn,
+.tc-direct-port.tc-site-rollout .hero.tc-cream-hero .actions .btn,
+.tc-direct-port.tc-site-rollout .hero-nav .nav-cta > .btn.glass { font-size:14px; }
+.tc-direct-port.tc-site-rollout .refinement-link,
+.tc-direct-port.tc-site-rollout .path-card .arrow a { font-size:15px; }
+.tc-direct-port:is(.page-home,.page-contact) .ready .panel .prow,
+.tc-direct-port:is(.page-home,.page-contact) .ready .panel .prow :is(.k,.v),
+.tc-direct-port.page-how-it-works .vstep .chips .chip { font-size:15px; }
+
+.page-home #supported .tc-service-guidance {
+  max-inline-size:740px; margin:30px auto 0; text-align:center;
+  color:var(--ink-2); font-size:17px; line-height:1.65; text-wrap:pretty;
+}
+.tc-coaching-support-note {
+  max-inline-size:940px; margin:28px auto 0; text-align:center;
+  color:#f3eed8; font-size:18px; line-height:1.65;
+}
+.tc-coaching-availability { max-inline-size:740px; margin-inline:auto; }
+.tc-coaching-availability .list-card { max-inline-size:none; margin:0; }
+.tc-experiences-link { margin:30px 0 0; text-align:center; }
+.tc-experiences-link .refinement-link {
+  color:var(--rust); font-weight:600; text-decoration:none;
+  text-transform:uppercase; letter-spacing:.08em;
+  border-bottom:1px solid currentColor; padding-bottom:4px;
+}
+.tc-direct-port.page-consulting .tc-consulting-scenario p { font-size:18px; }
+.tc-consulting-details { max-inline-size:940px; margin:0 auto; }
+.tc-consulting-detail {
+  display:grid; grid-template-columns:minmax(180px,28%) minmax(0,1fr);
+  gap:30px; padding:23px 0; border-bottom:1px solid rgba(243,238,216,.22);
+}
+.tc-consulting-detail:first-child { padding-top:0; }
+.tc-consulting-detail dt { font:400 19px/1.5 'Lora',serif; color:#d4eccd; }
+.tc-consulting-detail dd { margin:0; font:400 18px/1.65 'Source Sans 3',sans-serif; color:#f3eed8; }
+.tc-consulting-reduced-fee {
+  max-inline-size:740px; margin:30px auto 0; color:#f3eed8;
+  font-size:18px; line-height:1.65; font-style:italic; text-align:center;
+}
+@media(max-width:880px) {
+  .tc-consulting-detail { grid-template-columns:minmax(0,1fr); gap:8px; }
+}
+
+/* Share intrinsic heading tracks only between peers on the same visible row. */
+@supports(grid-template-rows:subgrid) {
+  @media(min-width:881px) {
+    .page-home #supported .paths-grid > .path-card {
+      display:grid; grid-template-rows:subgrid; grid-row:span 4; row-gap:0;
+      transform:none;
+    }
+    .page-home .process-grid > .pstep {
+      display:grid; grid-template-rows:subgrid; grid-row:span 3; row-gap:0;
+    }
+    .page-home .process-grid .num-ring { margin-inline:auto; }
+  }
+  @media(min-width:601px) {
+    :is(.page-coaching,.page-consulting) .process-wrap.four > .pstep {
+      display:grid; grid-template-rows:subgrid; grid-row:span 3; row-gap:0;
+    }
+    :is(.page-coaching,.page-consulting) .process-wrap.four .ring { margin-inline:auto; }
+    .page-consulting .tc-dec14-consulting-grid > .who-card {
+      display:grid; grid-template-rows:subgrid; grid-row:span 2; row-gap:0;
+    }
+  }
+}
+
+/* Let enlarged component text grow within the established responsive measures. */
+.tc-site-rollout .ready .inner > *,
+.tc-site-rollout .ready .panel,
+.tc-site-rollout .ready .prow > *,
+.tc-site-rollout .actions > .btn,
+.tc-site-rollout .pstep,
+.tc-site-rollout .path-card,
+.tc-site-rollout .who-card { min-inline-size:0; }
+.tc-site-rollout .ready .panel { max-inline-size:100%; box-sizing:border-box; }
+.tc-site-rollout .ready .panel :is(h3,.prow,.scope) { overflow-wrap:anywhere; }
+.tc-site-rollout .ready .prow .v { min-inline-size:0; }
+.tc-site-rollout .btn { max-inline-size:100%; overflow-wrap:anywhere; }
+.tc-site-rollout .hero-nav .row,
+.tc-site-rollout .hero-nav .navlinks,
+.tc-site-rollout .hero-nav .nav-cta { flex-wrap:wrap; min-inline-size:0; }
+.tc-site-rollout .hero-nav .nav-cta > .btn.glass { max-inline-size:100%; white-space:normal; }
+.tc-site-rollout .tc-availability-row > *,
+.tc-site-rollout .tc-availability-row .contacts a { min-inline-size:0; max-inline-size:100%; white-space:normal; overflow-wrap:anywhere; }
+.page-home #supported .aud-card { min-inline-size:0; }
+.page-home #supported :is(.aud-card h3,.path-card h4) { overflow-wrap:anywhere; }
+.tc-site-rollout .vstep > *,
+.tc-site-rollout .pcard,
+.tc-site-rollout .qa-acc summary > span:nth-child(2) { min-inline-size:0; overflow-wrap:anywhere; }
+.tc-direct-port .contact-faq-link { font-size:15px; }
+.page-home .expect li,
+.tc-site-rollout .darklist li { min-inline-size:0; }
+.page-home .expect li > span:last-child,
+.tc-site-rollout .darklist li > span:last-child { min-inline-size:0; overflow-wrap:anywhere; }
+.tc-site-rollout .scope-layout > * { min-inline-size:0; }
+.tc-site-rollout .scope-article :is(h2,p,a),
+.tc-site-rollout .scope-toc a { overflow-wrap:anywhere; }
+.tc-site-rollout :is(h1,h2) em { max-inline-size:100%; overflow-wrap:anywhere; }
+@media(max-width:880px) {
+  .page-home #supported .path-card.consulting h4 em { color:#88442D; }
+}
+/* Keep existing normal fragment clearance and accommodate a taller enlarged nav. */
+.tc-site-rollout #meet-brom-glidden { scroll-margin-top:max(112px,calc(var(--tc-site-nav-height,72px) + 16px)); }
+.tc-site-rollout #best-ways-to-reach-out { scroll-margin-top:max(96px,calc(var(--tc-site-nav-height,72px) + 16px)); }
+/* Emergency word wrapping is inert while words fit at the approved type size. */
+.tc-site-rollout :is(h1,h2,h3,h4),
+.tc-site-rollout .direct-card .org,
+.tc-site-rollout .tc-footer-s03__primary a { overflow-wrap:anywhere; min-inline-size:0; }
+.tc-direct-port.tc-site-rollout .hero.tc-cream-hero .actions .btn,
+.tc-direct-port.tc-site-rollout .btn { white-space:normal; }
+.tc-site-rollout .tc-footer-s03__primary a,
+.tc-site-rollout .scope-toc h2 { white-space:normal; overflow-wrap:anywhere; }
+.tc-site-rollout .tc-footer-s03__primary a {
+  display:grid; grid-template-columns:minmax(0,1fr); align-content:center;
+}
+.tc-direct-port.page-scope .scope-toc h2 { white-space:normal; overflow-wrap:anywhere; }
