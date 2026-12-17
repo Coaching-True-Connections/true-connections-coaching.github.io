@@ -1,0 +1,12 @@
+/* Balance content headings naturally; preserve the approved hero H1 arrangements. */
+.tc-site-rollout main > section:not(.hero) h2,
+.tc-site-rollout .ready h2,
+.page-consulting .process-wrap.four h4 { text-wrap:balance; }
+.tc-direct-port.page-coaching .tc-coaching-support-note {
+  max-inline-size:740px; margin:28px auto 0;
+  font-size:18px; line-height:1.65; text-align:center; color:#f3eed8;
+}
+/* Keep the added narrative paragraphs from ending with an isolated short word. */
+.page-coaching [data-screen-label="Coaching · Coaching at True Connections"] .standfirst + .standfirst {
+  text-wrap:pretty;
+}
