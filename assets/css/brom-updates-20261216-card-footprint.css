@@ -1,0 +1,16 @@
+/* Retain the prior phone-card footprint while allowing larger text to grow naturally; these minimums match the existing pixel-based type scale. */
+@media screen and (max-width:390px) {
+  .page-home #begin .panel {min-block-size:534.75px;}
+}
+@media screen and (max-width:367px) {
+  .page-home #begin .panel {min-block-size:565.9375px;}
+}
+@media screen and (max-width:358px) {
+  .page-home #begin .panel {min-block-size:589.125px;}
+}
+@media screen and (max-width:331px) {
+  .page-home #begin .panel {min-block-size:610.8125px;}
+}
+@media screen and (max-width:312px) {
+  .page-home #begin .panel {min-block-size:655.6875px;}
+}
