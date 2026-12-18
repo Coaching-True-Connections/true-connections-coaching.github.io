@@ -1,0 +1,37 @@
+/* Align only peer focus cards; stacked cards retain their natural spacing. */
+@supports (grid-template-rows:subgrid) {
+  @media (min-width:601px) {
+    .page-coaching .tc-dec14-consulting-grid > .who-card {
+      display:grid; grid-template-rows:subgrid; grid-row:span 2; row-gap:0;
+    }
+  }
+}
+/* A readable secondary email option, confined to the email contact card. */
+.tc-direct-port.page-contact .reach-card.email .tc-email-utility {
+  margin-top:12px; max-inline-size:100%; min-inline-size:0;
+  font:400 15px/1.5 'Source Sans 3',sans-serif; color:var(--ink-2);
+}
+.tc-email-utility #tc-contact-email-address {
+  display:block; min-inline-size:0; max-inline-size:100%;
+  overflow-wrap:anywhere; -webkit-user-select:all; user-select:all;
+}
+.tc-email-utility .tc-copy-email {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-block-size:44px; max-inline-size:100%; box-sizing:border-box;
+  margin-top:2px; padding:8px 0; border:0; border-radius:0;
+  background:transparent; color:#88442D; cursor:pointer;
+  font:600 15px/1.5 'Source Sans 3',sans-serif;
+  text-decoration:underline; text-underline-offset:3px;
+  white-space:normal; overflow-wrap:anywhere; text-align:left;
+}
+.tc-email-utility .tc-copy-email[hidden] { display:none; }
+.tc-email-utility :is(#tc-contact-email-address,.tc-copy-email):focus-visible {
+  outline:2px solid #285C3B; outline-offset:4px;
+}
+.tc-email-utility #tc-contact-email-status {
+  display:block; max-inline-size:100%; overflow-wrap:anywhere;
+}
+/* Leave the native narrow-screen contents control and heading untouched. */
+@media (min-width:881px) {
+  .tc-direct-port.page-scope .scope-toc a { font-size:15px; }
+}
