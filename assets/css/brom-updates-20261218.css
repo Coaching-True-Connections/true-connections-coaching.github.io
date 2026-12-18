@@ -9,3 +9,5 @@
 .page-coaching .tc-coaching-focus-body { min-inline-size:0; }
 .page-coaching .tc-coaching-focus-body p + p { margin-block-start:1em; }
 .page-how-it-works .vstep:nth-child(2) p + p { margin-block-start:16px; }
+/* Avoid competing focus/fragment animations during rapid keyboard activation. */
+html:has(.page-home #how-i-can-help:target) { scroll-behavior:auto; }
