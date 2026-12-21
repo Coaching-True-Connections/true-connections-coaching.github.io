@@ -1,0 +1,36 @@
+.tc-coaching-availability { max-inline-size: 940px; }
+.tc-coaching-details {
+  max-width: 940px;
+  margin: 0 auto;
+}
+.tc-coaching-detail {
+  display: grid;
+  grid-template-columns: minmax(180px, 28%) minmax(0, 1fr);
+  gap: 30px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.tc-coaching-detail:first-child { padding-top: 0; }
+.tc-coaching-detail dt {
+  margin: 0;
+  font-family: "Lora", Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--forest);
+}
+.tc-coaching-detail dd {
+  margin: 0;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+#tc-contact-email-status {
+  min-block-size: 1.5em;
+}
+@media (max-width: 880px) {
+  .tc-coaching-detail {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}
