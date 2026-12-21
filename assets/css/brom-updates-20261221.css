@@ -1,0 +1,17 @@
+/* Scoped additions for approved copy; retain existing component typography. */
+.page-consulting .tc-experiences-link .refinement-link { color:#D4ECCD; }
+.tc-direct-port.tc-site-rollout.page-consulting .tc-experiences-guidance {
+  margin:14px auto 0; max-inline-size:740px; text-align:center;
+  color:#f3eed8; font-size:14px; line-height:1.6;
+}
+.tc-direct-port.tc-site-rollout.page-how-it-works .tc-session-frequency p {
+  margin:0; font:inherit; color:inherit; line-height:inherit;
+}
+.tc-direct-port.tc-site-rollout.page-how-it-works .tc-session-frequency p + p { margin-block-start:1em; }
+@supports (grid-template-rows:subgrid) {
+  @media (min-width:1081px) {
+    .page-how-it-works [data-screen-label="How It Works · Choose your path"] .cards-3 > .pcard {
+      display:grid; grid-template-rows:subgrid; grid-row:span 2; row-gap:0;
+    }
+  }
+}
