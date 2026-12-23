@@ -1,0 +1,4 @@
+/* Scoped How It Works refinements; card descriptions retained from approved baseline. */
+.page-how-it-works .tc-getting-started-prose p{margin:0;font:inherit;color:inherit;line-height:inherit}.page-how-it-works .tc-getting-started-prose p+p{margin-block-start:20px}.page-how-it-works .tc-getting-started-prose p:first-child{font-style:italic}
+.page-how-it-works .tc-card-link{display:inline-block;margin-block-start:22px;color:#D4ECCD;justify-self:start;align-self:end}@supports(grid-template-rows:subgrid){@media(min-width:1081px){.page-how-it-works [data-screen-label="How It Works · Choose your path"] .cards-3>.pcard{grid-row:span 3}}}
+.tc-direct-port.tc-site-rollout.page-how-it-works [data-screen-label="How It Works · Logistics"] .spec-row .v{text-align:left;justify-self:stretch}
