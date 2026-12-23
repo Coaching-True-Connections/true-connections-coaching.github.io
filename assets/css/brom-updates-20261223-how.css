@@ -6,3 +6,6 @@
   .tc-direct-port.tc-site-rollout.page-how-it-works [data-screen-label="How It Works · Logistics"] .spec-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:baseline}
   .tc-direct-port.tc-site-rollout.page-how-it-works [data-screen-label="How It Works · Logistics"] .spec-row .k{max-width:none}
 }
+/* Match the local fallback to Source Sans 3 while its web font loads. */
+@font-face{font-family:'TC Source Sans Fallback';src:local('Arial'),local('Liberation Sans'),local('Helvetica');size-adjust:94.249062%;font-style:normal;font-weight:400}
+.page-how-it-works [data-screen-label="How It Works · Choose your path"] .pcard p{font-family:'Source Sans 3','TC Source Sans Fallback',sans-serif}
