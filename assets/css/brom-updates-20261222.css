@@ -5,20 +5,13 @@
 .page-consulting .tc-workshop-link a { color:#D4ECCD; }
 .tc-direct-port.tc-site-rollout .tc-pricing-clarification { max-width:740px; margin:22px auto 0; text-align:center; }
 .tc-direct-port.tc-site-rollout .tc-pricing-clarification a { text-decoration:underline; text-underline-offset:3px; }
-.page-coaching #begin .copy .actions > .btn,
-.page-consulting #begin .copy .actions > .btn { flex:1 1 auto; text-align:center; }
+/* Match the intrinsic 549.77px pair plus gap; keep side-by-side widths unchanged. */
+:is(.page-coaching,.page-consulting) #begin .copy .actions { container:tc-service-closing / inline-size; }
+@container tc-service-closing (max-width:34.4em) {
+  :is(.page-coaching,.page-consulting) #begin .copy .actions > .btn { flex:0 1 100%; width:100%; text-align:center; }
+}
 .page-consulting .tc-consulting-detail dd p { margin:0; font:inherit; color:inherit; line-height:inherit; }
 .page-consulting .tc-consulting-detail dd p + p { margin-block-start:18px; }
-.page-how-it-works .tc-getting-started-prose p { margin:0; font:inherit; color:inherit; line-height:inherit; }
-.page-how-it-works .tc-getting-started-prose p + p { margin-block-start:20px; }
-.page-how-it-works .tc-getting-started-prose p:first-child { font-style:italic; }
-.tc-direct-port.tc-site-rollout.page-how-it-works [data-screen-label="How It Works · Logistics"] .spec-row .v { text-align:left; justify-self:stretch; }
-.page-how-it-works .tc-card-link { display:inline-block; margin-block-start:22px; color:#D4ECCD; justify-self:start; align-self:end; }
-@supports (grid-template-rows:subgrid) {
-  @media(min-width:1081px) {
-    .page-how-it-works [data-screen-label="How It Works · Choose your path"] .cards-3 > .pcard { grid-row:span 3; }
-  }
-}
 .tc-direct-port.tc-site-rollout.page-contact .tc-response-lead { font-weight:600; }
 .tc-direct-port.tc-site-rollout.page-contact .tc-response-hours { margin-block-start:5px; }
 .tc-direct-port.tc-site-rollout.page-contact .tc-time { white-space:nowrap; }
