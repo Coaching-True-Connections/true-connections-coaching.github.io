@@ -9,3 +9,15 @@
 /* Match the local fallback to Source Sans 3 while its web font loads. */
 @font-face{font-family:'TC Source Sans Fallback';src:local('Arial'),local('Liberation Sans'),local('Helvetica');size-adjust:94.249062%;font-style:normal;font-weight:400}
 .page-how-it-works [data-screen-label="How It Works · Choose your path"] .pcard p{font-family:'Source Sans 3','TC Source Sans Fallback',sans-serif}
+
+/* Owner's session-rate clarification follows the existing comparison cards. */
+.page-how-it-works .tc-how-rate-clarification{
+  max-inline-size:740px;margin:30px auto 0;text-align:center;
+  color:#f3eed8;font:400 18px/1.65 'Source Sans 3',sans-serif;
+}
+.page-how-it-works .tc-how-rate-clarification p{margin:0;color:inherit;font:inherit}
+.page-how-it-works .tc-how-rate-clarification p+p{margin-block-start:14px}
+.page-how-it-works .tc-how-coaching-package-term{
+  max-inline-size:740px;margin:24px auto 0;text-align:center;
+  color:var(--ink-2);font:400 18px/1.65 'Source Sans 3',sans-serif;
+}

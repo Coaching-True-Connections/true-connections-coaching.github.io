@@ -450,14 +450,33 @@
     margin-block-start: calc(-1 * var(--testimonial-left-rise, 0px));
   }
 }
+/* Native same-page category navigation; testimonial grids remain unchanged. */
+.page-testimonials .tc-testimonial-categories{max-width:1000px;margin:0 auto 42px;text-align:center}
+.page-testimonials .tc-testimonial-categories ul{display:flex;flex-wrap:wrap;justify-content:center;list-style:none;margin:0;padding:0}
+.page-testimonials .tc-testimonial-categories li{min-width:0;padding:0 16px}
+.page-testimonials .tc-testimonial-categories li+li{border-inline-start:1px solid rgba(42,71,54,.28)}
+.page-testimonials .tc-testimonial-categories a{color:var(--green-deep);font:600 15px/1.5 'Source Sans 3',sans-serif;letter-spacing:.02em;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.page-testimonials .tc-testimonial-categories a:focus-visible{outline:3px solid var(--forest);outline-offset:4px}
+.page-testimonials .testimonial-group h2[id^="testimonials-"]{scroll-margin-block-start:max(112px,calc(var(--tc-site-nav-height,72px) + 24px))}
+@supports(scroll-margin-block-start:1lh){
+  .page-testimonials .testimonial-group h2[id^="testimonials-"]{scroll-margin-block-start:max(112px,1.7lh,calc(var(--tc-site-nav-height,72px) + 24px))}
+}
+@media(max-width:680px){
+  .page-testimonials .tc-testimonial-categories ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-testimonials .tc-testimonial-categories li{padding:9px 6px}
+  .page-testimonials .tc-testimonial-categories li+li{border-inline-start:0}
+  .page-testimonials .tc-testimonial-categories li:nth-child(even){border-inline-start:1px solid rgba(42,71,54,.28)}
+  .page-testimonials .tc-testimonial-categories li:nth-child(n+3){border-block-start:1px solid rgba(42,71,54,.28)}
+}
 </style>
 <link rel="stylesheet" href="/assets/css/brom-updates-20261216-evening.css">
 <link rel="stylesheet" href="/assets/css/brom-updates-20261217.css">
+<link rel="stylesheet" href="/assets/css/brom-updates-20261226-links.css">
 </head>
 <body class="tc-direct-port tc-site-rollout tc-nov11 tc-nov13 tc-nov16 tc-nov18 page-testimonials" data-brom-wide-review="">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Announce bar (Direction 04 signature) -->
-<div class="announce"><div class="announce-copy"><span class="announce-sentence">Free discovery call (15–20 minutes)</span> <a href="/contact-us/#best-ways-to-reach-out">Email or call Brom</a></div></div>
+<div class="announce" role="region" aria-label="Discovery call announcement"><div class="announce-copy"><span class="announce-sentence">Free discovery call (15–20 minutes)</span> <a href="/contact-us/#best-ways-to-reach-out">Email or call Brom</a></div></div>
 
 <header class="hero-nav">
   <div class="row">
@@ -470,6 +489,7 @@
 <a href="/coaching-services/">Coaching</a>
 <a href="/consulting-services/">Consulting</a>
 <a href="/how-it-works/">How It Works</a>
+<a href="/how-it-works/#rates-and-packages">Rates</a>
 <a href="/testimonials/" class="active" aria-current="page">Testimonials</a>
 <a href="/faq/">FAQ</a>
 <a href="/contact-us/">Contact</a>
@@ -516,7 +536,15 @@
 
 
 <section class="band sand tex testimonial-group" aria-labelledby="testimonials-personal-heading" data-screen-label="Testimonials · Personal growth">
-  <div class="head"><h2 id="testimonials-personal-heading">Personal growth and life direction</h2></div>
+  <nav class="tc-testimonial-categories" aria-label="Testimonial categories">
+    <ul>
+      <li><a href="#testimonials-personal-heading">Personal growth</a></li>
+      <li><a href="#testimonials-career-heading">Career and leadership</a></li>
+      <li><a href="#testimonials-relationships-heading">Relationships</a></li>
+      <li><a href="#testimonials-consulting-heading">Consulting and teams</a></li>
+    </ul>
+  </nav>
+  <div class="head"><h2 id="testimonials-personal-heading" tabindex="-1">Personal growth and life direction</h2></div>
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
@@ -541,7 +569,7 @@
   </div>
 </section>
 <section class="feature teal angle-top testimonial-group" aria-labelledby="testimonials-career-heading" data-screen-label="Testimonials · Career and leadership">
-  <div class="head"><h2 id="testimonials-career-heading">Career, leadership, and decision-making</h2></div>
+  <div class="head"><h2 id="testimonials-career-heading" tabindex="-1">Career, leadership, and decision-making</h2></div>
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
@@ -562,7 +590,7 @@
   </div>
 </section>
 <section class="band paper tex angle-top testimonial-group" aria-labelledby="testimonials-relationships-heading" data-screen-label="Testimonials · Relationships">
-  <div class="head"><h2 id="testimonials-relationships-heading">Relationships and communication</h2></div>
+  <div class="head"><h2 id="testimonials-relationships-heading" tabindex="-1">Relationships and communication</h2></div>
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
@@ -588,7 +616,7 @@
 </div>
 
 <section class="band sand tex testimonial-group" aria-labelledby="testimonials-consulting-heading" data-screen-label="Testimonials · Consulting and team">
-  <div class="head"><h2 id="testimonials-consulting-heading">Consulting and team support</h2></div>
+  <div class="head"><h2 id="testimonials-consulting-heading" tabindex="-1">Consulting and team support</h2></div>
   <div class="testimonial-grid">
     <blockquote class="testimonial-card">
       <span class="testimonial-mark" aria-hidden="true">“</span>
@@ -619,7 +647,7 @@
       <h2 id="testimonials-cta-heading">Start the conversation.</h2>
       <p>Maybe you see a little of yourself in one of these stories. Or perhaps what you’re facing is entirely different.</p>
       <p>If you’ve been trying to figure out what to say when you reach out, “I’m not quite sure where to start, but I’d like to talk” is plenty.</p>
-      <p>I offer a free 15–20-minute discovery call so you can ask questions, tell me a little about what’s going on, and get a feel for whether you’d like to work with me.</p>
+      <p>I offer a free 15–20-minute phone call so you can ask questions, tell me a little about what’s going on, and get a feel for whether you’d like to work with me.</p>
       <div class="actions"><a href="/contact-us/#best-ways-to-reach-out" class="btn primary">Email or Call Brom</a><a href="/how-it-works/#rates-and-packages" class="btn glass">View Rates &amp; Packages</a></div>
     </div>
     <div class="panel"><div class="ribbon">Scope note</div><h3>Coaching &amp; consulting only</h3><p class="scope" style="font-size:15px;color:#d9d2c2;line-height:1.6;margin-top:4px;">True Connections provides coaching and consulting services only. Services are not therapy, diagnosis, or clinical mental health treatment.</p></div>

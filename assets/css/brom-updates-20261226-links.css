@@ -4,3 +4,6 @@
 .tc-direct-port.tc-site-rollout .tc-standalone-link:focus-visible{outline:3px solid currentColor;outline-offset:5px}
 .page-contact .tc-general-email a{text-decoration:underline;text-underline-offset:3px}
 .page-contact .reach-card.email > p + p{margin-top:.65em}
+
+/* Balance service headings without changing the intentional hero arrangements. */
+.page-home .path-card h4{text-wrap:balance}
