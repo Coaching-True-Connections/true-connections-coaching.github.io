@@ -1,0 +1,6 @@
+/* Canonical standalone-link role from the approved Home service links. */
+.tc-direct-port.tc-site-rollout .tc-standalone-link{display:inline-block;max-inline-size:100%;font-family:'Source Sans 3',sans-serif;font-size:15px;font-style:normal;font-weight:600;line-height:1.6;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;color:var(--ink);overflow-wrap:anywhere;text-wrap:balance}
+.tc-direct-port.tc-site-rollout .tc-standalone-link--dark{color:#D4ECCD}
+.tc-direct-port.tc-site-rollout .tc-standalone-link:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.page-contact .tc-general-email a{text-decoration:underline;text-underline-offset:3px}
+.page-contact .reach-card.email > p + p{margin-top:.65em}
