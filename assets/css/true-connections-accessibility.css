@@ -33,6 +33,9 @@
   line-height: 0;
   background: var(--transition-from);
 }
+/* Cover fractional-pixel joins on standard page transition sequences.
+ * Keep How It Works and Contact special stacking/masks at their baseline. */
+:is(.page-home,.page-about,.page-coaching,.page-consulting,.page-testimonials) .section-transition { margin-bottom: -1px; }
 .section-transition--hero {
   --transition-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'><path d='M0,0 C320,86 700,4 1040,58 C1240,90 1360,26 1440,46 L1440,90 L0,90 Z' fill='white'/></svg>");
 }
